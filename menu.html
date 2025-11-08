@@ -1,0 +1,222 @@
+   
+     <head>
+           <title>VaryFrutas Manu</title>
+<meta name="description" content="VaryFrutas Manu"/>
+
+    </head>
+<a href="index.html" class="cta-btn" aria-label="Home Page">
+    Home Page <i class="fa-solid fa-arrow-lift"></i>
+  </a>
+
+  <section class="section-container" id="Home">
+
+
+
+     <!__This is Vary Frutas best-selling Menu__>   
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>VaryFrutas Menu</title>
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+  />
+  <style>
+    body {
+      margin: 0;
+      font-family: "Poppins", Arial, sans-serif;
+      background-color: #000; /* black background */
+      color: #f9d342; /* bright yellow text */
+      text-align: center;
+      padding: 40px 20px;
+    }
+
+    h1 {
+      font-size: 2.5em;
+      letter-spacing: 2px;
+      margin-bottom: 10px;
+    }
+
+    .tagline {
+      font-size: 1.1em;
+      color: #f7e27d;
+      margin-bottom: 40px;
+    }
+
+    .menu-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 60px;
+      margin-bottom: 50px;
+    }
+
+    .menu-section {
+      position: relative;
+      width: 280px;
+      padding: 20px;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.7);
+      text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.8);
+      color: #fff; /* white text on images */
+    }
+
+    .menu-section::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.55); /* dark overlay for readability */
+      z-index: 0;
+      border-radius: 12px;
+    }
+
+    /* Background images for each section */
+    .juices {
+      background: url("juice.jpg") center/cover no-repeat;
+    }
+
+    .smoothies {
+      background: url("smoothie.jpg") center/cover no-repeat;
+    }
+
+    /* Put content above overlay */
+    .menu-section h2,
+    .menu-section ul {
+      position: relative;
+      z-index: 1;
+      color: #f9d342; /* golden text */
+      text-shadow: 0 0 6px rgba(0, 0, 0, 0.9);
+    }
+
+    h2 {
+      text-decoration: underline;
+      margin-bottom: 15px;
+      font-size: 1.6em;
+    }
+
+    ul {
+      list-style-type: disc;
+      text-align: left;
+      padding-left: 20px;
+      font-weight: 600;
+      font-size: 1.1em;
+      color: #f9d342;
+    }
+
+    /* Service Section */
+    .services {
+      margin-top: 40px;
+    }
+
+    .services h3 {
+      font-size: 1.3em;
+      color: #f9d342;
+      margin-bottom: 10px;
+    }
+
+    .services p {
+      font-size: 1.1em;
+      color: #fff;
+    }
+
+    /* Contact / Order Section */
+    .order-section {
+      margin-top: 50px;
+    }
+
+    .order-section h3 {
+      font-size: 1.3em;
+      margin-bottom: 15px;
+    }
+
+    .order-btn {
+      background-color: #f9d342;
+      color: #000;
+      border: none;
+      padding: 12px 30px;
+      font-size: 1.1em;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    .order-btn:hover {
+      background-color: #ffe970;
+    }
+
+    .contact {
+      margin-top: 20px;
+      font-size: 1.1em;
+    }
+
+    .contact i {
+      margin-right: 8px;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .menu-container {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .menu-section {
+        width: 85%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <h1><i class="fa-solid fa-lemon"></i> VARYFRUTAS</h1>
+  <p class="tagline">Fresh | Healthy | Natural | Refreshing</p>
+
+  <h2>MENU</h2>
+
+  <div class="menu-container">
+    <div class="menu-section juices">
+      <h2>JUICES</h2>
+      <ul>
+        <li>Pineapple Juice</li>
+        <li>Carrot Juice</li>
+        <li>Watermelon Juice</li>
+        <li>Mango Juice</li>
+        <li>Apple Juice</li>
+        <li>Cucumber & Lemon Detox</li>
+      </ul>
+    </div>
+
+    <div class="menu-section smoothies">
+      <h2>SMOOTHIES</h2>
+      <ul>
+        <li>Banana Smoothie</li>
+        <li>Tiger Nut Smoothie</li>
+        <li>Carrot Smoothie</li>
+        <li>Avocado Smoothie</li>
+        <li>Mixed Fruit Smoothie</li>
+        <li>Banana–Tiger Nut–Date Special</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="services">
+    <h3><i class="fa-solid fa-bell-concierge"></i> WE ALSO SERVE AT:</h3>
+    <p>
+      Weddings <i class="fa-solid fa-ring"></i> |
+      Birthday Parties <i class="fa-solid fa-cake-candles"></i> |
+      Corporate Events <i class="fa-solid fa-lightbulb"></i>
+    </p>
+  </div>
+<div class="order-section">
+    <h3><i class="fa-solid fa-phone"></i> To Order:</h3>
+    <a href="https://wa.me/233244113479?text=Hi%2C%20I%20want%20to%20place%20an%20order%21" 
+       class="order-btn" target="_blank">
+        <i class="fa-solid fa-cart-shopping"></i> Place Order Now
+    </a>
+    <p class="contact"><i class="fa-brands fa-whatsapp"></i> 0244113479</p>
+    <p>#VARYFRUTAS — Freshness in Every Sip!</p>
+</div>
+
+</body>
+</html>
